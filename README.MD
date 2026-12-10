@@ -1,21 +1,42 @@
-# Walmart Omnichannel, SEO & AEO Data Analytics Portfolio (US & MX)
+# Walmart Omnichannel & AEO: _An Exploratory Case Study (US & MX)_ [Work in Progress]
 
-desarrollado por Laura Rubi alias Rubinet
-Proyecto de portafolio de **Data Analytics** enfocado en el ecosistema retail de **Walmart (México y Estados Unidos)**. Integra tres enfoques analíticos clave:
+**Autor:** Laura Rubi (alias Rubinet)
+**Fecha de inicio:** 2026-11-26
+Este proyecto tiene la expectativa de abordar unificadamente 3 perspectivas de datos de principio a fin: 
+| **(A)** Inteligencia del negocio y Análisis de datos | **(B)** Perspectiva de negocio |  **(C)** Entendimiento del comportamiento del usuario |
+Así que este repositorio es un "Trabajo en Progreso" especialmente integrando estas tres perspectivas.
+
+> ### Project Overview (English Summary)
+> **End-to-End Omnichannel Funnel & Business Analysis**  
+> **Author:** Laura Rubi (aka Rubinet)
+> **Project Timeline:** 2026-11-26 – Present
+>
+> This repository presents a full-stack business analysis project designed to holistically integrate three core data perspectives from end to end:
+> * **(A)Business Intelligence and Data Analytics:** Structuring, cleaning, and analyzing enterprise datasets for strategic decision-making while aligning with Data Governance & Naming Conventions.
+> * **(B)Retail & eCommerce Operations:** Translating omnichannel sales flows into actionable business metrics.
+> * **(C) UX & Service Design:** Mapping user behavior, friction points, and the end-to-end customer journey to cross-reference them with hard data.
+> Therefore, this repository is a 'Work in Progress,' particularly in how it integrates these three perspectives.
+---
+## 🌐(A) Inteligencia del negocio y Análisis de datos 🛠️
+Desde la perspectiva de **Data Analytics and Business Intelligence** enfocada en el ecosistema retail de **Walmart (México y Estados Unidos)**. Realizo tres análisis clave:
 1. **Exploratory Data Analysis (EDA):** comportamiento omnicanal (App, Web y visitas físicas a tiendas/POI) y perfil socioeconómico.
-2. **Fullstack Data Analysis:** arquitectura reproducible por etapas (Raw $\rightarrow$ Interim $\rightarrow$ Processed) y modelado relacional ligero sin depender de servidores externos.
-3. **Funnel & AEO Analysis:** análisis del recorrido hacia la conversión y visibilidad de marca frente a competidores en motores de búsqueda tradicionales y respuestas de IA (*Answer Engine Optimization*).
+2. **Fullstack Data Analysis:** arquitectura reproducible por etapas (Raw $\rightarrow$ Interim $\rightarrow$ Processed) y <modelado relacional ligero> sin depender de servidores externos.
+3. **Funnel & SEO / AEO Analysis:** análisis del recorrido hacia la conversión y visibilidad de marca frente a competidores en motores de búsqueda tradicionales y respuestas de IA (*Answer Engine Optimization*).
 
 ---
 
-## Alcance y Transparencia de Datos
+### Alcance y Transparencia de Datos
 
-Dado que este es un proyecto de portafolio independiente **sin acceso a servidores internos, Google Search Console** tomo como base **M Four Omni Traffic Data Schema de Walmart** publicado en Datarade (https://datarade.ai/data-products/omnichannel-consumer-journeys-1st-party-3b-events-verifi-mfour), la arquitectura opera de forma local/portable con los primeros registros del Dataset (CSV + SQLite en memoria/archivo) combinando:
+Dado que este es un proyecto exploratorio de caso de estudio independiente **sin acceso a servidores internos, Google Search Console oficiales de Walmart** tomo como base **M Four Omni Traffic Data Schema de Walmart** publicado en Datarade (https://datarade.ai/data-products/omnichannel-consumer-journeys-1st-party-3b-events-verifi-mfour), la arquitectura de este estudio opera de forma local/portable con los primeros registros del Dataset (CSV + SQLite en memoria/archivo) combinando:
 * **Datos estructurados de muestra verificada para USA / y simulados para México:** dataset omnicanal de 30 registros (15 US / 15 MX) basado en esquemas de medición *first-party* (App, Web, POI y exposición publicitaria) y eventos intactos para US y simulados para MX.
 * **Datos públicos y observaciones propias:** referencias de tendencias de búsqueda en México (Google Trends) y auditorías manuales de visibilidad en motores de IA (ChatGPT, Gemini, Perplexity y HubSpot).
+---
+### Contexto del negocio
+E-commerce de Walmart: es el canal de venta online de Walmart en general. Incluye productos que Walmart vende directamente y también productos de terceros.
+Marketplace de Walmart: es la parte de ese e-commerce donde vendedores externos (sellers) publican y venden sus propios productos a través de Walmart.
 
 ---
-## 🛠️ Stack tecnológico
+### Stack tecnológico para el análisis de datos
 
 | Tecnología | Uso |
 | :--- | :--- |
@@ -40,9 +61,9 @@ walmart-omnichannel-aeo-portfolio/
 
 ---
 
-## Estado Actual del Proyecto y Estructura de Archivos
+### Estado Actual del Proyecto y Estructura de Archivos
 
-Siguiendo buenas prácticas de gestión de datos (separación estricta entre datos crudos, intermedios y procesados), esta tabla muestra el avance actual de cada componente:
+Siguiendo buenas prácticas de gestión de datos (separación estricta entre datos crudos, intermedios y procesados), e imaginando una estructura organizada intermedia (No robusta, de un corporativo). Esta tabla muestra el avance actual de cada componente.
 
 | Carpeta / Archivo | Etapa del Flujo | Descripción | Estado |
 | :--- | :--- | :--- | :--- |
@@ -60,7 +81,7 @@ Siguiendo buenas prácticas de gestión de datos (separación estricta entre dat
 
 ---
 
-## Modelo de Datos Propuesto (Esquema Estrella Ligero)
+### Modelo de Datos Propuesto (Esquema Estrella Ligero)
 
 Para evitar duplicidad de métricas al cruzar distintas granularidades (búsquedas por fecha, comportamiento omnicanal y etapas de embudo) sin infraestructura en la nube, el proyecto se diseña para correr sobre **SQLite (`sqlite3`) / DuckDB**:
 
@@ -73,7 +94,7 @@ Para evitar duplicidad de métricas al cruzar distintas granularidades (búsqued
 
 ---
 
-## Próximos Pasos
+### Próximos Pasos
 - [ ] Exportar y subir el notebook terminado desde Google Colab a `notebooks/`.
 - [ ] Modularizar las reglas de limpieza en `src/01_clean_omnichannel.py`.
 - [ ] Completar `docs/data_dictionary.md` con las reglas de homologación entre ingresos anuales (US) y mensuales estimados (MX).
