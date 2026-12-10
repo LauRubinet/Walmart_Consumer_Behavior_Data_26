@@ -79,8 +79,8 @@ Siguiendo buenas prácticas de gestión de datos (separación estricta entre dat
 | `src/01_clean_omnichannel.py` | Procesamiento / ETL | Script modular para automatizar la limpieza y creación de columnas desde `raw/` hacia `processed/`. | Pendiente |
 | `sql/funnel_and_aeo_queries.sql` | Consultas Analíticas | Consultas SQL sobre esquema estrella ligero (`fact_trends_mx`, `fact_aeo_visibility`, `fact_funnel_simulated`). | Pendiente |
 | `docs/dataset_context.md` | Documentación | Contexto bilingüe (EN/ES) de *Consumer Behavior Data*, referencia a Datarade/MFour y adaptación de `incom_tier_mx`. | Completado |
-| `docs/data_dictionary.md` | Documentación | Diccionario explicativo de variables, monedas (USD vs. MXN) y reglas de valores nulos. | Pendiente |
-| `docs/data_dictionary.csv` | Documentación | Diccionario formal de tipo de datos de variables, monedas (USD vs. MXN) y reglas de valores nulos. | Completado |
+| `docs/data_dictionary.md` | Documentación | Diccionario explicativo de variables, monedas (USD vs. MXN) y reglas de valores nulos. | Pendiente <br> 22 de 176 tipos de datos |
+| `docs/data_dictionary.csv` | Documentación | Diccionario formal de tipo de datos de variables, monedas (USD vs. MXN) y reglas de valores nulos. | Completado <br> 176 tipos de datos |
 | `outputs/` | Entregables | Gráficos exportados (`.png`) y tablas resumen para presentación ejecutivo. | Pendiente |
 
 ---
