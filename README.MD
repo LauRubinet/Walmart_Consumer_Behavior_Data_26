@@ -1,9 +1,13 @@
 # Walmart Omnichannel & AEO: _An Exploratory Case Study (US & MX)_ [Work in Progress]
 
-**Autor:** Laura Rubi (alias Rubinet)
+**Autor:** Laura Rubi (alias Rubinet)<br>
 **Fecha de inicio:** 2026-11-26
-Este proyecto tiene la expectativa de abordar unificadamente 3 perspectivas de datos de principio a fin: 
-| **(A)** Inteligencia del negocio y Análisis de datos | **(B)** Perspectiva de negocio |  **(C)** Entendimiento del comportamiento del usuario |
+
+Este proyecto tiene la expectativa de abordar unificadamente 3 perspectivas de datos de principio a fin:
+
+| (A) Inteligencia del negocio y Análisis de datos | (B) Perspectiva de negocio | (C) Entendimiento del comportamiento del usuario |
+| :--- | :--- | :--- |
+
 Así que este repositorio es un "Trabajo en Progreso" especialmente integrando estas tres perspectivas.
 
 > ### Project Overview (English Summary)
