@@ -8,7 +8,7 @@ Este proyecto tiene la expectativa de abordar unificadamente 3 perspectivas de d
 | (A) Inteligencia del negocio y Análisis de datos | (B) Perspectiva de negocio | (C) Entendimiento del comportamiento del usuario |
 | :--- | :--- | :--- |
 
-Así que este repositorio es un "Trabajo en Progreso" especialmente integrando estas tres perspectivas.
+Así que este repositorio es un "Trabajo en Progreso" especialmente integrando estas tres perspectivas. <br>
 
 > ### Project Overview (English Summary)
 > **End-to-End Omnichannel Funnel & Business Analysis**  
@@ -19,6 +19,7 @@ Así que este repositorio es un "Trabajo en Progreso" especialmente integrando e
 > * **(A)Business Intelligence and Data Analytics:** Structuring, cleaning, and analyzing enterprise datasets for strategic decision-making while aligning with Data Governance & Naming Conventions.
 > * **(B)Retail & eCommerce Operations:** Translating omnichannel sales flows into actionable business metrics.
 > * **(C) UX & Service Design:** Mapping user behavior, friction points, and the end-to-end customer journey to cross-reference them with hard data.
+>
 > Therefore, this repository is a 'Work in Progress,' particularly in how it integrates these three perspectives.
 ---
 ## 🌐(A) Inteligencia del negocio y Análisis de datos 🛠️
@@ -30,7 +31,6 @@ Desde la perspectiva de **Data Analytics and Business Intelligence** enfocada en
 ---
 
 ### Alcance y Transparencia de Datos
-
 Dado que este es un proyecto exploratorio de caso de estudio independiente **sin acceso a servidores internos, Google Search Console oficiales de Walmart** tomo como base **M Four Omni Traffic Data Schema de Walmart** publicado en Datarade (https://datarade.ai/data-products/omnichannel-consumer-journeys-1st-party-3b-events-verifi-mfour), la arquitectura de este estudio opera de forma local/portable con los primeros registros del Dataset (CSV + SQLite en memoria/archivo) combinando:
 * **Datos estructurados de muestra verificada para USA / y simulados para México:** dataset omnicanal de 30 registros (15 US / 15 MX) basado en esquemas de medición *first-party* (App, Web, POI y exposición publicitaria) y eventos intactos para US y simulados para MX.
 * **Datos públicos y observaciones propias:** referencias de tendencias de búsqueda en México (Google Trends) y auditorías manuales de visibilidad en motores de IA (ChatGPT, Gemini, Perplexity y HubSpot).
